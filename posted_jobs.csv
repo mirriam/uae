@@ -1,4 +1,43 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+"Senior Economist, Arabian Peninsula",Full-time,,6 - 10 Years,أبو ظبي,Administration & Operations,2026-12-10,2027-03-11,"Job description: The Arab Monetary Fund (AMF)is seeking an experienced and highly qualified Senior Economistto join its Surveillance and Financing Department. Key Responsibilities.
+
+• Contribute to the preparation of economic surveillance reports, country assessments, and policy notes for member countries.
+
+• Conduct macroeconomic, financial sector, debt sustainability, and risk analyses to support economic reform programs.
+
+• Develop economic indicators, forecasting models, and analytical tools for policy assessment and surveillance.
+
+• Provide policy advice and technical assistance on macroeconomic and structural reforms.
+
+• Lead and contribute to research studies on regional and global economic and financial issues.
+
+• Draft policy briefs, recommendations, and reports for senior stakeholders and policymakers.
+
+• Support the preparation of AMF flagship economic publications and reports.
+
+• Design and deliver training programs, workshops, and capacity-building initiatives for member countries.
+
+• Build and maintain effective relationships with government authorities, central banks, and international financial institutions.
+
+• Monitor economic developments and provide forward-looking policy recommendations to support sustainable growth and economic stability. Qualifications & Requirements
+
+• Ph. D. in Economics, Finance, or a related field from a recognized university.
+
+• Minimum of 8 years of relevant experience in economics, finance, research, or policy advisory roles.
+
+• Proven expertise in macroeconomic analysis, econometrics, economic modeling, and forecasting.
+
+• Strong proficiency in statistical and econometric software, including EViews, STATA, MATLAB, Python, R, and related tools.
+
+• Demonstrated experience in economic research and publication in peer-reviewed journals.
+
+• Experience in designing and delivering training and capacity-building programs.
+
+• Strong analytical, communication, and stakeholder management skills.
+
+• Fluency in Arabic and English; French language skills are an advantage.",http://www.amf.org.ae/careers,https://ae.linkedin.com/company/arab-monetary-fund,صندوق النقد العربي,http://www.amf.org.ae/media/sqypdpnj/amf-fullcolor-logo-white-bg-rgb.svg,Finance & Banking,,,http://www.amf.org.ae,,"صندوق النقد العربي مؤسسة مالية عربية إقليمية تأسست عام 1976، وبدأت في ممارسة نشاطها عام 1977، ويبلغ عدد الدول الأعضاء فيها 22 دولة عربية وهي: 
+
+الأردن، الإمارات العربية المتحدة، البحرين، تونس، الجزائر، جيبوتي، السعودية، السودان، سوريا، الصومال، العراق، عُمان، فلسطين، قطر، القُمر المتحدة، الكويت، لبنان، ليبيا، مصر، المغرب، موريتانيا، اليمن.",https://ae.linkedin.com/jobs/view/senior-economist-arabian-peninsula-at-arab-monetary-fund-4501331446,2027-03-11,
 Senior Credit Risk Modeller - UAE,Full-time,Master's Degree,Less than 1 Year,دبي,Information Technology,2026-12-10,2027-03-11,"About Flap Kap Flap Kap is a data-driven fintech lender providing short-term working capital to SMEs in the UAE. We underwrite businesses on their financial health and cash flow dynamics rather than traditional collateral-based criteria, using AI-powered credit models built inhouse. We lend across three products: POS Financing — installment facilities for B 2 C merchants with significant card-based revenue Short Term Loan (STL) — working capital facilities for B 2 B trading, service and manufacturing SMEs Invoice Discounting (ID) — advances against approved receivables from verified debtors The role You'll be the senior modeller on the Credit team — the person who owns how our credit models are built, validated and improved. Our underwriting runs on AI-powered models built in-house; your job is to make them measurably better, prove it with rigorous out-ofsample evidence, and make sure the analysts and the Investment Committee can trust what the models say. This is a senior individual contributor role. You won't manage a team at the outset, but your models and validation standards will set the bar the analysts and our automated credit engine work to, and there is a path to leading a modelling function as the team grows. What You'll Do Credit model development Build, recalibrate and extend the product-specific credit models and scorecards across POS, STL and IDEngineer predictive features from bank statements, VAT filings, AECB reports, financial statements and POS transaction data Choose between rules-based, statistical and machine learning approaches on the evidence, and document the trade-offs Work with product and engineering to put models and pre-screening rules into our automated decision engine on the platform Validation, monitoring and portfolio analytics Validate every model out-of-sample and out-of-time with leakage controls, and challenge results that look too good to be true Track model performance, stability and drift; report on cohort performance, early warning indicators, and the accuracy of our risk ratings against realised outcomes Analyse portfolio performance to find where our criteria are wrong — which thresholds reject good businesses, which let bad ones through — and propose policy amendments for approval Build the analysis that justifies changes to exposure caps, pricing bands, refinancing thresholds and eligibility criteria Credit decisions and governance Support underwriters and the Investment Committee on the hardest files with a model-informed view, and explain what the model is saying in plain language Maintain model documentation, versioning and governance to a standard that stands up to lender due diligence Coach analysts on how the models work, how to use them well, and where not to trust them Requirements 5-8 years in credit risk modelling or credit analytics — UAE or regional bank, fintech / non-bank lender, credit bureau or risk consultancy A track record of building and validating PD, scorecard or rating models that went live, ideally on SME or thin-file lending Strong Python and SQL (R or SAS welcome); hands-on with scikit-learn and gradient boosting such as XGBoost Rigorous validation discipline: out-of-sample and out-of-time testing, leakage control, calibration, and clear communication of model limitations Working knowledge of the UAE credit infrastructure: AECB, trade licences, VAT filings, and how cash-flow underwriting differs from collateral-based lending Strong AI skills — good knowledge of how models work, including LLM-based tools, and experience using them to create value for the credit team The judgement to challenge a model, or a commercial team, when the evidence doesn't support it Nice to have Master's degree in finance, statistics, machine learning or a related quantitative field IFRS 9 / ECL modelling or independent model validation experience Exposure to invoice discounting or receivables finance Familiarity with automated decisioning and the tradeoffs between rules-based and model-based approval Experience mentoring analysts or leading a small modelling team What Success Looks Like 3 months — you understand all three products and their models, have reviewed their validation and monitoring, and are shipping analysis the credit team uses. You've identified at least two model or policy criteria that don't hold up against portfolio data and proposed evidence-backed changes 6 months — the credit models are measurably better calibrated and more stable on your work, and rating-to-outcome accuracy has improved Benefits Competitive Salaries Paid time off Healthcare coverage A highly collaborative team environment that will support your professional and personal growth A culture that promotes Work-Life balance and Wellbeing A culture of learning and innovation.",http://www.flapkap.com,https://ae.linkedin.com/company/flapkap,FlapKap,https://cdn.prod.website-files.com/61d4c4efc2832d740f541a8d/6431cb82e9cbf01b7b2b437a_logo.svg,Media & Entertainment,,,http://www.flapkap.com,48hrs Running a business is hard,"Fast. Flexible. Friendly. SME Financing
 Get funding for Retail, Ecommerce, Restaurants
 Get Funded in 48hrs",https://ae.linkedin.com/jobs/view/senior-credit-risk-modeller-uae-at-flapkap-4500278895,2027-03-11,
