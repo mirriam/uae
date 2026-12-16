@@ -2320,3 +2320,38 @@ Through Rixos Hotels’ passion for entertainment, activities, gourmet and wellb
 Being aware of the fact that the satisfaction of its employees has a very important share on the basis of its guest-oriented service approach, Rixos offers and encourages various training opportunities so that each team member can advance in their career goals in the best way possible.
 
 Known for their hospitality, attentive personalized service and fine cuisine, Rixos Hotels received global recognition and top ratings from distinguished specialist professional bodies such as the American Five Star Diamond Award, Conde Nast, World Travel Awards and Great Hotels of the World.",https://ae.linkedin.com/jobs/view/executive-assistant-to-general-manager-at-rixos-hotels-4502658322,2027-03-16,
+"Cybersecurity Engineer: (PAM), (DLP) & Email Security",Full-time,Bachelor's Degree,3 - 5 Years,أبو ظبي,Administration & Operations,2026-12-14,2027-03-16,"Cybersecurity Engineer: (PAM), (DLP) & Email Security Job Summary We are seeking a hands-on Cybersecurity Engineer to design, deploy, and manage our Privileged Access Management, Data Loss Prevention, and Email Security infrastructure built on the Fortinet security suite (Forti PAM, Forti DLP, Forti Mail). The successful candidate will be responsible for securing privileged credentials and sessions, preventing sensitive data exfiltration, and protecting the organization's email ecosystem against phishing, spoofing, and business email compromise. This role requires deep technical expertise in privileged session management, data classification and policy engineering, and mail security gateway architecture, along with the ability to work cross-functionally with network, SOC, and compliance teams to continuously mature the organization's security posture. Required Skills & Qualifications:
+
+• Bachelor's degree in Computer Science, Information Security, Information Technology, or a related field (or equivalent hands-on professional experience).
+
+• Minimum 3–5 years of hands-on experience administering enterprise security infrastructure, with demonstrable experience on at least two of: Forti PAM (or equivalent PAM platforms such as Cyber Ark, Beyond Trust, Delinea), Forti DLP (or equivalent DLP platforms such as Forcepoint, Symantec DLP, Microsoft Purview), Forti Mail (or equivalent mail security gateways such as Proofpoint, Mimecast, Microsoft Defender for Office 365).
+
+• Solid working knowledge of email authentication protocols: SPF, DKIM, DMARC, and MTA-STS.
+
+• Strong understanding of Active Directory, Entra ID, LDAP, RADIUS, and SAML/SSO integration.
+
+• Experience with Microsoft 365 hybrid Exchange environments, including mail-flow connectors and transport rules.
+
+• Familiarity with privileged session management concepts: credential vaulting, JIT access, session recording, and RBAC design.
+
+• Knowledge of data classification methodologies and DLP policy engineering (regex, fingerprinting, exact data match).
+
+• Practical experience with network fundamentals (TCP/IP, DNS, routing/switching basics) and firewall/security appliance administration.
+
+• Ability to read and interpret logs across SIEM, mail gateway, and endpoint agent consoles for troubleshooting and incident investigation.
+
+• Strong scripting/automation aptitude (Power Shell, Python, or Bash) for reporting, log parsing, or policy automation is a plus. Requirements Preferred Qualifications
+
+• Fortinet certifications: NSE 4/5/6/7, or specific Forti PAM/Forti Mail specialist certifications where available.
+
+• Certifications in adjacent domains: Comp TIA Security+, Cy SA+, CISSP, CISM, or CEH.
+
+• Experience working toward or maintaining compliance with ISO/IEC 27001 (Information Security Management), ISO/IEC 27701 (Privacy Information Management), or ISO 22301 (Business Continuity).
+
+• Familiarity with healthcare-sector regulatory frameworks and data protection requirements (e. g., HIPAA-equivalent standards and UAE healthcare data protection regulations, including DOH/DHA compliance where applicable); prior experience securing healthcare or other regulated environments (finance, telecom) is strongly preferred.
+
+• Experience with vulnerability management platforms (Qualys, Nessus) and NAC solutions (Aruba Clear Pass) is a plus, given cross-team overlap with Sec Ops.
+
+• Exposure to Microsoft Defender for Endpoint, Forti Manager/Forti Gate, and broader Fortinet Security Fabric integration.
+
+• Prior experience in multi-tenant MSSP or shared-services security environments.",https://talentone.ae,https://ae.linkedin.com/company/talentoneae,TalentOne,https://talentone.ae/wp-content/uploads/2024/11/Logo.png,Information Technology,,,https://talentone.ae,,"We are your trusted partner for recruitment and staffing solutions across key industries in the UAE and beyond. As a PureHealth Asset, we specialize in connecting talented professionals with organizations that value expertise, innovation and dedication. Whether you’re looking to expand your team or take the next step in your career, TalentOne is here to make the process seamless and successful.",https://ae.linkedin.com/jobs/view/cybersecurity-engineer-pam-dlp-email-security-at-talentone-4499675856,2027-03-16,
