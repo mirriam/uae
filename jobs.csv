@@ -463,3 +463,32 @@ Headquartered in Ras Al Khaimah in the United Arab Emirates, we employ over 3000
 
 Julphar has an extensive portfolio of generic medicines, branded generics, and over-the-counter medicines.
 Phone: +971 7 246 1461",https://ae.linkedin.com/jobs/view/production-technician-at-julphar-4503763627,2027-03-19,
+AI Product Engineer (Agents & Orchestration),Full-time,Bachelor's Degree,,"دبي, الإمارات العربية المتحدة",Information Technology,2026-12-07,2027-03-19,"“Keep the first two shots. Change the voiceover to Egyptian Arabic. Give me three different endings.”At POPCORN Studio, we’re building a Saa S platform that helps brands and creators turn a brief into a finished video ad. Your job is to make requests like this work reliably, while keeping the creator in control of the final cut. You’ll own features from the first prototype to production, including the interface creators use, the AI agents that do the work and the orchestration engine that coordinates them. This is a full-time, on-site role in Dubai Media City. What you’ll build.
+
+• Build AI agents that interpret creative briefs, ask for missing details and call tools to produce scripts, storyboards, images, video and audio.
+
+• Build a system that generates task-specific agents and orchestrators from reusable components, with clear limits on tool access and cost.
+
+• Turn each brief into an executable plan. Route work between agents and models, run independent steps in parallel and validate outputs before the next step.
+
+• Give creators a clear way to preview, approve and revise individual scenes. When one scene changes, rerun only the steps that depend on it.
+
+• Build the frontend, APIs, data models and background workers behind each feature. Make long-running jobs resumable so a failed render never forces a creator to start over.
+
+• Use traces, automated evaluations and real user feedback to improve output quality, completion rates, time to first preview and cost per finished video. What we’re looking for
+
+• Experience shipping customer-facing Saa S features across the frontend and backend, with ownership of what happens after launch.
+
+• Hands-on experience building and deploying AI agents that use tools, maintain state and return structured outputs. You can explain when to let a model decide and when to use code.
+
+• Experience orchestrating multi-step workflows in production, including retries, timeouts, fallbacks and safeguards against duplicate work or charges.
+
+• Strong full-stack development skills. We work with Type Script, React, Next. js, Node. js, APIs and relational databases.
+
+• Product judgment. You can work with designers, engineers and creators to decide what to automate, where to ask for approval and how to measure whether a change helped. Especially useful experience Video or audio processing, generative media, model evaluation, workflow engines or Arabic-language products. How to apply Apply through Linked In with your CV. Highlight one agent or orchestration system you personally shipped. What did it do for users, what failed in production and how did you improve it? A public demo, repository or short write-up is welcome. Please keep confidential work private.",https://www.popcornstudio.ai,https://ae.linkedin.com/company/popcornstudioai,Popcorn,https://media.licdn.com/dms/image/v2/D4D0BAQFztjczG1lz7Q/company-logo_200_200/B4DZ6TjO7nG8AE-/0/1780591947825/popcornfilms_logo?e=2147483647&v=beta&t=LeVdxWuyeGaSAb4nehFsIYx657iDQ2ksB_ouC4L0UOI,,,,https://www.popcornstudio.ai,,"Popcorn is an AI Studio building the future of ad creation.
+
+We help brands create content, campaigns, and experiences faster through AI-powered creativity and production.
+
+Our platform features a zero-prompt creation experience and advanced Arabic lip-sync technology supporting multiple dialects.
+
+Based in Dubai. Built for the Middle East. Designed for the world.",https://ae.linkedin.com/jobs/view/ai-product-engineer-agents-orchestration-at-popcorn-4502046157,2027-03-19,
